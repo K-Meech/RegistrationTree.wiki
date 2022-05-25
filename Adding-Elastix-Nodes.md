@@ -2,12 +2,14 @@ An Elastix registration can be added by right clicking on a node and selecting '
 
 This will open the menu of controls for elastix:
 
-<img src="https://github.com/K-Meech/registrationTree/blob/main/images/elastix_menu.png" width="500">
+<img src="https://github.com/K-Meech/RegistrationTree/blob/main/images/elastix_menu.png" width="500">
 
 For the 'elastix installation directory' you will have to point to where your elastix installation is. If you haven't installed elastix yet - select the version you want from this page: https://elastix.lumc.nl/download.php and download the relevant file from github. Unzip it somewhere on your computer.
 **Note:** at the moment elastix versions 5.0.0 and lower are supported.
 
 Adjust any settings you want - the details of these parameters can be found in the elastix manual, which you can download from the same place as elastix.
+
+The 'Write transformed images via transformix?' checkbox toggles using transformix to write transformed images with the initial and final transform to the temporary directory. It should usually stay disabled, and only be enabled for debugging purposes if strange results are seen from the elastix registration.
 
 At the bottom there are 4 checkboxes that allow you to crop your fixed/moving image and use a downsampled version of it. This is useful if you images are very large, as elastix cannot directly accept HDF5/N5 file formats and these images will be written again to your temporary folder. Cropping can also be useful to remove features in an image which are not relevant to the registration.
 
